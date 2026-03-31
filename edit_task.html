@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+</head>
+<body>
+    <h2>Edit Task</h2>
+
+    <a href="/">Dashboard</a>
+    <a href="/logout">Logout</a>
+
+    <br><br>
+
+    <form method="POST">
+        Title: <input type="text" name="title" value="{{ task.title }}"><br><br>
+        Description: <input type="text" name="description" value="{{ task.description }}"><br><br>
+        Due Date: <input type="date" name="due_date" value="{{ task.due_date }}"><br><br>
+        Status:
+        <select name="status">
+            <option>Pending</option>
+            <option>Completed</option>
+        </select><br><br>
+        <button type="submit">Update Task</button>
+    </form>
+</body>
+</html>
